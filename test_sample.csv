@@ -1,0 +1,51 @@
+candidate_id,rank,score,reasoning
+CAND_0000031,1,0.7126,Recommendation Systems Engineer at Swiggy; verified MLflow (75/100); 6 yrs experience
+CAND_0000022,2,0.2849,Mechanical Engineer at Hooli; 1 yrs experience; built mechanical engineer at Hooli — minor concern: 150-day notice period
+CAND_0000015,3,0.2761,Software Engineer at Razorpay; 5 yrs experience — minor concern: inactive 131 days
+CAND_0000038,4,0.2596,Java Developer at Swiggy; 7 yrs experience — minor concern: low response rate (20%)
+CAND_0000010,5,0.2429,Data Engineer at Ola; verified Object Detection (81/100); 5 yrs experience — minor concern: 120-day notice period
+CAND_0000014,6,0.2305,Frontend Engineer at Zomato; verified FAISS (77/100); 8 yrs experience — minor concern: based in Hyderabad (not Pune/Noida)
+CAND_0000023,7,0.2196,Software Engineer at Acme Corp; 4 yrs experience — minor concern: based in New York (not Pune/Noida)
+CAND_0000049,8,0.2159,Mechanical Engineer at Wayne Enterprises; 12 yrs experience — minor concern: 120-day notice period
+CAND_0000026,9,0.1935,Graphic Designer at Initech; 7 yrs experience; built accountant at Acme Corp — minor concern: inactive 263 days
+CAND_0000045,10,0.1933,Project Manager at Initech; 12 yrs experience
+CAND_0000048,11,0.1853,Mobile Developer at CRED; 10 yrs experience — minor concern: 120-day notice period
+CAND_0000024,12,0.1837,HR Manager at TCS; 8 yrs experience; built accountant at Infosys — minor concern: inactive 154 days
+CAND_0000040,13,0.1779,Customer Support at Globex Inc; 2 yrs experience — minor concern: inactive 143 days
+CAND_0000001,14,0.1604,Backend Engineer at Mindtree; 7 yrs experience — minor concern: based in Toronto (not Pune/Noida)
+CAND_0000030,15,0.1596,Marketing Manager at Dunder Mifflin; 10 yrs experience; built content writer at Hooli — minor concern: inactive 239 days
+CAND_0000002,16,0.1573,Operations Manager at Wipro; 12 yrs experience; built marketing manager at Acme Corp — minor concern: inactive 223 days
+CAND_0000016,17,0.1552,Accountant at Infosys; 5 yrs experience — minor concern: inactive 184 days
+CAND_0000042,18,0.1546,HR Manager at Wayne Enterprises; 5 yrs experience; built hr manager at Wayne Enterprises — minor concern: inactive 243 days
+CAND_0000027,19,0.1463,DevOps Engineer at Infosys; 4 yrs experience; Tier-1 education (IIT Bombay) — minor concern: based in Kolkata (not Pune/Noida)
+CAND_0000046,20,0.1461,Mechanical Engineer at Hooli; 8 yrs experience — minor concern: inactive 123 days
+CAND_0000033,21,0.1425,Graphic Designer at Wipro; 9 yrs experience — concern: low response rate (8%)
+CAND_0000009,22,0.1385,"Mechanical Engineer at Dunder Mifflin; 11 yrs experience — concern: 150-day notice period, inactive 147 days"
+CAND_0000011,23,0.135,"QA Engineer at Pied Piper; 2 yrs experience — concern: inactive 155 days, based in Hyderabad (not Pune/Noida)"
+CAND_0000039,24,0.1334,Marketing Manager at Acme Corp; 4 yrs experience
+CAND_0000043,25,0.1309,"Cloud Engineer at Swiggy; 8 yrs experience — concern: 120-day notice period, low response rate (4%)"
+CAND_0000020,26,0.1307,"Mechanical Engineer at Wipro; 6 yrs experience; built civil engineer at Dunder Mifflin — concern: inactive 261 days, based in Ahmedabad (not Pune/Noida)"
+CAND_0000004,27,0.1291,Marketing Manager at Dunder Mifflin; 4 yrs experience; built operations manager at Infosys — concern: 120-day notice period
+CAND_0000013,28,0.1284,Civil Engineer at Globex Inc; 1 yrs experience — concern: based in Dubai (not Pune/Noida)
+CAND_0000007,29,0.1214,Civil Engineer at Wipro; 6 yrs experience
+CAND_0000025,30,0.1211,"Frontend Engineer at Tech Mahindra; 7 yrs experience — concern: 120-day notice period, based in Vizag (not Pune/Noida)"
+CAND_0000019,31,0.1153,Project Manager at Wayne Enterprises; 6 yrs experience; Tier-1 education (IISc Bangalore) — concern: based in Trivandrum (not Pune/Noida)
+CAND_0000017,32,0.1151,"Accountant at Wipro; 12 yrs experience — concern: inactive 231 days, based in Bangalore (not Pune/Noida)"
+CAND_0000034,33,0.1105,"Business Analyst at Wipro; 14 yrs experience; built business analyst at Wipro — concern: low response rate (15%), inactive 171 days"
+CAND_0000006,34,0.1041,"Business Analyst at Wayne Enterprises; 6 yrs experience — concern: 150-day notice period, low response rate (12%)"
+CAND_0000012,35,0.1012,"Operations Manager at Stark Industries; 1 yrs experience — concern: low response rate (16%), inactive 238 days"
+CAND_0000037,36,0.0985,"Business Analyst at Stark Industries; 14 yrs experience — concern: inactive 194 days, based in Dubai (not Pune/Noida)"
+CAND_0000032,37,0.0958,".NET Developer at Cognizant; 8 yrs experience — concern: 150-day notice period, inactive 176 days"
+CAND_0000005,38,0.0945,Accountant at Stark Industries; 11 yrs experience — concern: inactive 265 days
+CAND_0000021,39,0.0939,Project Manager at Wipro; 14 yrs experience — concern: inactive 214 days
+CAND_0000018,40,0.0924,"Frontend Engineer at Acme Corp; 7 yrs experience — concern: 120-day notice period, low response rate (16%)"
+CAND_0000041,41,0.088,Operations Manager at Hooli; 14 yrs experience — concern: low response rate (7%)
+CAND_0000036,42,0.0868,"Project Manager at Initech; 11 yrs experience — concern: inactive 193 days, based in Trivandrum (not Pune/Noida)"
+CAND_0000035,43,0.0814,"Full Stack Developer at Globex Inc; 4 yrs experience — concern: inactive 137 days, based in Hyderabad (not Pune/Noida)"
+CAND_0000047,44,0.0797,Project Manager at TCS; 2 yrs experience — concern: based in Kochi (not Pune/Noida)
+CAND_0000029,45,0.0748,"Business Analyst at Wipro; 7 yrs experience — concern: low response rate (12%), inactive 267 days"
+CAND_0000028,46,0.074,Operations Manager at Wipro; 1 yrs experience — concern: low response rate (14%)
+CAND_0000008,47,0.0739,Operations Manager at Wipro; 4 yrs experience — concern: inactive 192 days
+CAND_0000044,48,0.0732,"Frontend Engineer at Tech Mahindra; 6 yrs experience — concern: inactive 194 days, based in Indore (not Pune/Noida)"
+CAND_0000003,49,0.0719,"Customer Support at TCS; 1 yrs experience — concern: 150-day notice period, based in Austin (not Pune/Noida)"
+CAND_0000050,50,0.0663,"Business Analyst at Infosys; 14 yrs experience; Tier-1 education (Georgia Tech) — concern: inactive 244 days, based in Gurgaon (not Pune/Noida)"

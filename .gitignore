@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+embeddings/
+*.csv
+India_runs_data_and_ai_challenge/
+.DS_Store
+.streamlit/secrets.toml
